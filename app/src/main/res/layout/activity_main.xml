@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/button_finish"
+        android:layout_width="199dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="32dp"
+        android:text="Ende"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button_config" />
+
+    <Button
+        android:id="@+id/button_prod_model"
+        android:layout_width="199dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="20dp"
+        android:text="Artikeldaten"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <Button
+        android:id="@+id/button_config"
+        android:layout_width="199dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="32dp"
+        android:text="Konfig"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button_stat_year" />
+
+    <Button
+        android:id="@+id/button_stat_year"
+        android:layout_width="199dp"
+        android:layout_height="42dp"
+        android:text="Jahr"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button_stat_month" />
+
+    <Button
+        android:id="@+id/button_stat_month"
+        android:layout_width="199dp"
+        android:layout_height="42dp"
+        android:text="Monat"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button_last_10_orders" />
+
+    <Button
+        android:id="@+id/button_last_10_orders"
+        android:layout_width="199dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="16dp"
+        android:text="letzte 10 Bestellungen"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button_prod_model" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Shop Adventure 1.5"
+        android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
