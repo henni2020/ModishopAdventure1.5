@@ -65,7 +65,7 @@ public class ActivityProdModel2 extends AppCompatActivity  implements Constants 
             ear.addRequestParam("action", "read_products_data" );
             //ear.addRequestParam("action", "read_10days_sales_volume" );
 
-            TextView tv = (TextView)findViewById(R.id.editTextProdModel2);
+            TextView tv = (TextView) findViewById(R.id.editTextProdModel2);
             ear.addRequestParam("products_model", tv.getText().toString());
             ear.postRequest();
 
@@ -127,7 +127,7 @@ public class ActivityProdModel2 extends AppCompatActivity  implements Constants 
         findViewById(R.id.button_prod_model_query).setOnClickListener(
                 new View.OnClickListener() {
                     public void onClick(View v) {
-                        //Log.d(LOG_TAG, Thread.currentThread().getStackTrace()[2].getClassName()+" ("+Thread.currentThread().getStackTrace()[2].getLineNumber()+")"+"\n" );
+                        Log.d(LOG_TAG, Thread.currentThread().getStackTrace()[2].getClassName()+" ("+Thread.currentThread().getStackTrace()[2].getLineNumber()+")"+"\n" );
 
                         DataApiDownloadRunnable dadr = new DataApiDownloadRunnable();
                         Thread t = new Thread(dadr);
